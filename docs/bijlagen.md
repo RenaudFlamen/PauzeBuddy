@@ -8,17 +8,17 @@
   * [Protocol](url)
   * [Rapport](url)
     
-* Interviews (N=x)
+* Interviews (N=3)
   * [Protocol](url)
   * [Rapport](url)
     
 ## Definition
 
-* User testing wave 1 (N=x)
+* User testing wave 1 (N=4)
   * [Protocol](url)
   * [Rapport](url)
     
-* User testing wave 2 (N=x)
+* User testing wave 2 (N=4)
   * [Protocol](url)
   * [Rapport](url)
 
